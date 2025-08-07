@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Poluição Ambiental - Reflexão e Ação</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #e6f5ff;
+            color: #222;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #006699;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .container {
+            padding: 30px;
+        }
+
+        .imagem {
+            width: 100%;
+            max-width: 600px;
+            display: block;
+            margin: 20px auto;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: #004466;
+        }
+
+        .critica {
+            background-color: #ffcccc;
+            padding: 15px;
+            margin: 20px 0;
+            border-left: 5px solid red;
+        }
+
+        .construtiva {
+            background-color: #ccffcc;
+            padding: 15px;
+            margin: 20px 0;
+            border-left: 5px solid green;
+        }
+
+        .interacao {
+            margin-top: 30px;
+            text-align: center;
+        }
+
+        button {
+            background-color: #008000;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 16px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #006400;
+        }
+
+        footer {
+            background-color: #004466;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Poluição Ambiental: Um Problema de Todos Nós</h1>
+</header>
+
+<div class="container">
+    <img src="https://www.ideiasocioambiental.com.br/wp-content/uploads/2020/04/Servi%C3%A7o-de-reciclagem.jpg" alt="Poluição ambiental" class="imagem">
+
+    <p>A poluição ambiental é uma das maiores ameaças à vida no planeta. A queima de combustíveis fósseis, o descarte irregular de lixo e a poluição das águas prejudicam não apenas a natureza, mas também a saúde humana.</p>
+
+    <div class="critica">
+        <h2>💢 Crítica Social</h2>
+        <p>Enquanto comunidades inteiras sofrem com enchentes, lixo acumulado e ar poluído, grandes corporações continuam lucrando com atividades que degradam o meio ambiente. Onde está a responsabilidade social?</p>
+    </div>
+
+    <div class="construtiva">
+        <h2>🌱 Crítica Construtiva</h2>
+        <p>Precisamos cobrar políticas públicas mais eficazes, incentivar a educação ambiental nas escolas e apoiar iniciativas de reciclagem e energia limpa. Todos podemos começar mudando pequenos hábitos no dia a dia.</p>
+    </div>
+
+    <div class="interacao">
+        <h2>👉 Você pode ajudar!</h2>
+        <p>Clique no botão abaixo para receber uma dica simples de como contribuir:</p>
+        <button onclick="mostrarDica()">Me dê uma dica</button>
+        <p id="dica" style="font-weight: bold; margin-top: 15px;"></p>
+    </div>
+</div>
+
+<footer>
+    © 2025 - Projeto de Conscientização Ambiental | Gabriel Alves
+</footer>
+
+<script>
+    const dicas = [
+        "Separe o lixo reciclável do lixo comum.",
+        "Economize água fechando a torneira ao escovar os dentes.",
+        "Evite o uso de plásticos descartáveis.",
+        "Plante uma árvore no seu bairro ou escola.",
+        "Use transporte público ou bicicleta sempre que possível.",
+        "Denuncie despejo irregular de lixo à prefeitura.",
+        "Divulgue informações ambientais nas redes sociais com responsabilidade.",
+        "Prefira comprar de empresas com práticas sustentáveis."
+    ];
+
+    function mostrarDica() {
+        const dicaAleatoria = dicas[Math.floor(Math.random() * dicas.length)];
+        document.getElementById('dica').innerText = dicaAleatoria;
+    }
+</script>
+
+</body>
+</html>
